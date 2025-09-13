@@ -305,7 +305,7 @@ def sudoku_solve(board):
     continue_BL = True
     while continue_BL:
         step_triplet = sudoku_step(board)
-        if (step_triplet == 123456789):
+        if (step_triplet == 123456789) or (step_triplet == -1):
             show_board(board)
             continue_BL = False
         else:
